@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DavisDev | Mobile & Web App Developer Portfolio</title>
+    
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Professional portfolio of DavisDev, specializing in cross-platform mobile app development (Flutter/Dart), frontend web, and backend web application architectures.">
+    <meta name="keywords" content="Mobile Developer, Flutter, Dart, React, Web App Developer, Software Engineer, Portfolio">
+    <meta name="author" content="DavisDev">
+    
+    <!-- Open Graph (Facebook / LinkedIn) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="DavisDev | Mobile & Web App Developer Portfolio">
+    <meta property="og:description" content="Explore my portfolio showcasing production-ready mobile apps, scalable web apps, and modern design systems.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1200&h=630&q=80">
+    
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="DavisDev | Mobile & Web App Developer Portfolio">
+    <meta name="twitter:description" content="Explore my portfolio showcasing production-ready mobile apps, scalable web apps, and modern design systems.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Gradients -->
+    <div class="blob-wrapper">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="navbar-header" id="navbar">
+        <div class="navbar-container container">
+            <a href="#home" class="logo">
+                <span class="logo-accent">&lt;</span>DavisDev<span class="logo-accent"> /&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">What I Do</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#portfolio" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link contact-btn">Contact Me</a></li>
+                </ul>
+            </nav>
+            
+            <button class="mobile-toggle-btn" id="mobile-toggle" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-tagline">Available for Full-Time & Freelance Roles</span>
+                    <h1 class="hero-title">Building Premium <br><span class="gradient-text" id="typed-text">Digital Experiences</span></h1>
+                    <p class="hero-description">
+                        Hi, I'm a passionate Software Developer specializing in crafting high-performance **mobile applications**, responsive **websites**, and scalable **web apps** that bridge functionality with aesthetic excellence.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#portfolio" class="btn btn-primary">
+                            <span>View My Work</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Get In Touch</span>
+                        </a>
+                    </div>
+                    <div class="social-links-row">
+                        <a href="https://github.com/Davisdavy" target="_blank" aria-label="GitHub" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/davis-wafula/" target="_blank" aria-label="LinkedIn" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://stackoverflow.com/users/10698100/davis" target="_blank" aria-label="Stack Overflow" class="social-link"><i class="fab fa-stack-overflow"></i></a>
+                        <a href="mailto:davisdavy96@gmail.com" aria-label="Email" class="social-link"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="glow-card-container">
+                        <div class="glow-card">
+                            <div class="glow-card-header">
+                                <div class="dot red"></div>
+                                <div class="dot yellow"></div>
+                                <div class="dot green"></div>
+                                <span class="tab-title">main.dart</span>
+                            </div>
+                            <div class="glow-card-body">
+                                <pre><code><span class="code-keyword">import</span> 'package:flutter/material.dart';
+
+<span class="code-keyword">void</span> main() => runApp(TezaApp());
+
+<span class="code-keyword">class</span> <span class="code-class">TezaApp</span> <span class="code-keyword">extends</span> <span class="code-class">StatelessWidget</span> {
+  <span class="code-annotation">@override</span>
+  <span class="code-class">Widget</span> build(<span class="code-class">BuildContext</span> context) {
+    <span class="code-keyword">return</span> <span class="code-class">MaterialApp</span>(
+      theme: <span class="code-class">ThemeData</span>.dark(),
+      home: <span class="code-class">DashboardScreen</span>(
+        title: <span class="code-string">'DavisDev Portfolio'</span>,
+      ),
+    );
+  }
+}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section section-padding" id="about">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Get To Know Me</span>
+                    <h2 class="section-title">About DavisDev</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-image-container">
+                        <div class="about-image-frame">
+                            <img src="profile.jpg" alt="Davis Wafula" class="about-profile-img">
+                        </div>
+                    </div>
+                    
+                    <div class="about-content">
+                        <div class="about-text">
+                            <h3>Who am I?</h3>
+                            <p>I am a multifaceted software engineer with a deep-rooted passion for building clean, user-centric, and maintainable software architectures. My programming philosophy centers on visual excellence, semantic integrity, and performance optimization.</p>
+                            <p>Whether it is building custom platform channels in native mobile architectures or building microservice backends for complex web interfaces, I enjoy bridging the gap between business specifications and robust software executions.</p>
+                            
+                            <div class="about-stats">
+                                <div class="stat-item">
+                                    <span class="stat-num">3+</span>
+                                    <span class="stat-lbl">Years Experience</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-num">20+</span>
+                                    <span class="stat-lbl">Projects Completed</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-num">99%</span>
+                                    <span class="stat-lbl">Client Satisfaction</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="about-details" style="margin-top: 40px;">
+                            <h3>My Focus Areas</h3>
+                            <ul class="focus-list">
+                                <li>
+                                    <div class="focus-icon"><i class="fas fa-mobile-alt"></i></div>
+                                    <div class="focus-content">
+                                        <h4>Mobile First</h4>
+                                        <p>Crafting production-grade cross-platform apps using Flutter and React Native with native-level optimizations.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="focus-icon"><i class="fas fa-globe"></i></div>
+                                    <div class="focus-content">
+                                        <h4>Modern Web</h4>
+                                        <p>Developing ultra-fast, accessible static websites and layouts styled with custom interactive CSS design systems.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="focus-icon"><i class="fas fa-layer-group"></i></div>
+                                    <div class="focus-content">
+                                        <h4>Fullstack Web Apps</h4>
+                                        <p>Integrating React frontend frameworks with secure RESTful APIs, WebSockets, and database servers.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- What I Do Section -->
+        <section class="services-section section-padding" id="services">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">My Specializations</span>
+                    <h2 class="section-title">What I Offer</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card">
+                        <div class="service-glow"></div>
+                        <div class="service-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>Mobile App Development</h3>
+                        <p>Providing custom app designs and logic structures utilizing Flutter/React Native. I specialize in offline storage integrations, background sync operations, mapping interfaces, and push delivery alerts.</p>
+                        <ul class="service-bullet-list">
+                            <li>Cross-Platform Deployments</li>
+                            <li>Bespoke Interface Design</li>
+                            <li>Sensor & GPS Integrations</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Service 2 -->
+                    <div class="service-card">
+                        <div class="service-glow"></div>
+                        <div class="service-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>Creating lightweight landing pages, blogs, and marketing websites that boot within milliseconds. Utilizing highly accessible semantic HTML structures alongside custom, robust styling systems.</p>
+                        <ul class="service-bullet-list">
+                            <li>Search Engine Optimization</li>
+                            <li>High Lighthouse Performances</li>
+                            <li>Responsive Multi-devices Styles</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Service 3 -->
+                    <div class="service-card">
+                        <div class="service-glow"></div>
+                        <div class="service-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h3>Web App Development</h3>
+                        <p>Engineering complex single-page apps (SPAs) and dashboards for secure systems. I handle route handling frameworks, dynamic data fetching, reactive state layers, and third-party API configurations.</p>
+                        <ul class="service-bullet-list">
+                            <li>Interactive Dashboards</li>
+                            <li>State Architecture Design</li>
+                            <li>Fast Client-Server Synchronization</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section section-padding" id="skills">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">My Toolbox</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="skills-tabs-container">
+                    <div class="skills-tabs" role="tablist">
+                        <button class="tab-btn active" data-tab="mobile" role="tab" aria-selected="true">Mobile Dev</button>
+                        <button class="tab-btn" data-tab="web" role="tab" aria-selected="false">Web Dev</button>
+                        <button class="tab-btn" data-tab="webapp" role="tab" aria-selected="false">Web Apps</button>
+                        <button class="tab-btn" data-tab="tools" role="tab" aria-selected="false">Tools & DevOps</button>
+                    </div>
+                    
+                    <div class="skills-panes">
+                        <div class="skills-pane active" id="skills-pane-content">
+                            <!-- Dynamic skills content rendered by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio-section section-padding" id="portfolio">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Showcase</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="portfolio-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                    <button class="filter-btn" data-filter="web">Websites</button>
+                    <button class="filter-btn" data-filter="webapp">Web Apps</button>
+                </div>
+                
+                <div class="portfolio-grid" id="portfolio-grid">
+                    <!-- Dynamic project cards rendered by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Let's Connect</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Let's build something awesome together!</h3>
+                        <p>Have an exciting mobile application project, website design, or complex portal that you want implemented? Reach out and let's start brainstorming.</p>
+                        
+                        <div class="contact-details-list">
+                            <div class="contact-detail-item">
+                                <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                                <div class="text-box">
+                                    <span>Email Me</span>
+                                    <a href="mailto:davisdavy96@gmail.com">davisdavy96@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="icon-box"><i class="fas fa-phone-alt"></i></div>
+                                <div class="text-box">
+                                    <span>Call / WhatsApp</span>
+                                    <a href="tel:+254723556706">+254 723 556706</a>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="icon-box"><i class="fab fa-stack-overflow"></i></div>
+                                <div class="text-box">
+                                    <span>Stack Overflow</span>
+                                    <a href="https://stackoverflow.com/users/10698100/davis" target="_blank">Davis Profile</a>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="icon-box"><i class="fab fa-github"></i></div>
+                                <div class="text-box">
+                                    <span>GitHub</span>
+                                    <a href="https://github.com/Davisdavy" target="_blank">github.com/Davisdavy</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" name="name" required placeholder="John Doe">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Your Email</label>
+                                    <input type="email" id="email" name="email" required placeholder="john@example.com">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                    <input type="text" id="subject" name="subject" required placeholder="Project Collaboration">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Hello Davis, I would like to discuss..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span>Send Message</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                            <div id="form-feedback" class="form-feedback"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-bar">
+        <div class="container footer-container">
+            <p class="copyright">&copy; 2026 DavisDev. Built with Passion. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#portfolio">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="projects.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
